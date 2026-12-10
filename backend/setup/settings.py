@@ -2,7 +2,7 @@ import os
 from pathlib import Path
 from datetime import timedelta
 import dj_database_url
-import cloudinary  
+import cloudinary
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
@@ -20,9 +20,9 @@ INSTALLED_APPS = [
     "django.contrib.contenttypes",
     "django.contrib.sessions",
     "django.contrib.messages",
-    "cloudinary_storage",  
+    "cloudinary_storage",
     "django.contrib.staticfiles",
-    "cloudinary",  
+    "cloudinary",
     "rest_framework",
     "rest_framework_simplejwt",
     "corsheaders",
@@ -97,6 +97,8 @@ STORAGES = {
         "BACKEND": "whitenoise.storage.CompressedManifestStaticFilesStorage",
     },
 }
+
+STATICFILES_STORAGE = STORAGES["staticfiles"]["BACKEND"]
 
 CLOUDINARY_STORAGE = {
     "CLOUD_NAME": os.environ.get("CLOUDINARY_CLOUD_NAME", "fzr0zq0o"),

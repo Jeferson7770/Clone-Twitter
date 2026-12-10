@@ -39,7 +39,6 @@ const Settings: React.FC<SettingsProps> = ({ toggleTheme, currentTheme }) => {
   const [isConfirming, setIsConfirming] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
 
-  // Estados para a alteração de senha
   const [oldPassword, setOldPassword] = useState('');
   const [newPassword, setNewPassword] = useState('');
   const [confirmPassword, setConfirmPassword] = useState('');
@@ -132,7 +131,6 @@ const Settings: React.FC<SettingsProps> = ({ toggleTheme, currentTheme }) => {
           </AppearanceContainer>
         )}
 
-        {/* Secção dedicada à Segurança e Alteração de Senha */}
         <SecuritySection>
           <Title>Segurança (Alterar Senha)</Title>
           <Description>
